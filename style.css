@@ -160,7 +160,7 @@ nav.nav-drawer ul li a:hover {
 #hero {
     height: 50vh;
     /* 📸 imagesフォルダ内の hero.jpg を背景に指定 */
-    background-image: url('images/hero.jpg'); 
+    background-image: url('images/hero.JPG'); 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
