@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>養心館</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 🌐 1. 上部固定ヘッダー（ロゴとボタンだけを入れます） -->
+    <header>
+        <div class="header-logo">養心館</div>
+        
+        <!-- 全画面共通のメニューボタン -->
+        <button class="menu-toggle" id="menu-toggle-btn" aria-label="メニューを開く">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="menu-text">MENU</span>
+        </button>
+    </header>
+
+    <!-- 🧭 2. 左から引き出されるメニュー本体（★ヘッダーの外側に独立させました） -->
+    <nav class="nav-drawer" id="nav-drawer-menu">
+        <div class="drawer-logo">養心館</div>
+        <ul>
+            <li><a href="#hero" class="menu-link">ホーム</a></li>
+            <li><a href="#about" class="menu-link">道場について</a></li>
+            <li><a href="#map" class="menu-link">アクセス</a></li>
+            <li><a href="#schedule" class="menu-link">スケジュール</a></li>
+            <li><a href="#qa" class="menu-link">よくある質問</a></li>
+            <li><a href="#news" class="menu-link">お知らせ</a></li>
+            <li><a href="https://www.instagram.com/yoshinkan_omiya?stkn=MWhmMzExMWV0d2k5Zw%3D%3D&utm_source=qr" target="_blank" class="insta-link menu-link">Instagram</a></li>
+        </ul>
+    </nav>
+
+    <!-- 🖤 3. メニューが開いたときの後ろの黒い背景マスク -->
+    <div class="menu-overlay" id="menu-overlay-bg"></div>
+
+
+    <!-- 📄 4. 右側のメインコンテンツエリア -->
+    <div class="main-content">
+
+        <!-- 1. メインビジュアル -->
+        <section id="hero">
+            <div class="hero-content">
+                
+                <p>見学・体験 随時受付中！</p>
+            </div>
+        </section>
+
+        <!-- 2. 説明文 ＆ 道場について（3つの写真タッチ連動） -->
+        <section id="about" class="container">
+            <h2>養心館について</h2>
+            <p class="intro-text">
+                養心館は、大宮剣道連盟に加盟している50年以上続いている道場です。<br>
+                現在は養心館出身の若手先生が指導をしています。<br>
+                養心館では剣道を通して、競技としての勝ち負けはもちろん、武道として礼儀・作法や基礎体力向上、メンタル面（忍耐力・継続力）を学ぶことができ、人としての土台を作ることができます。<br>
+                七夕やハロウィンなどのイベントでは、小中学生向けのパーティーを開催しています。
+                
+
+
+            </p>
+            
+ <div class="photo-grid">
+            <!-- 写真1 -->
+            <div class="photo-card">
+                <!-- 💡 data-bgに写真のパス、data-titleとdata-textに中央に出したい文章を書きます -->
+                <div class="interactive-photo" data-bg="images/photo1.jpg" data-modal-bg="images/photo1_large.jpg" data-title="礼儀・作法" data-text="剣道には「礼に始まり、礼に終わる」という言葉があるように、相手への感謝や敬意を重んじる考えがあります。これは、相手は「倒すべき敵」ではなく剣を交えて自分自身を成長させてくれる「尊敬・感謝すべき相手」として捉え、勝敗を超えた人間的な気品や思いやりの心を形にしたものが剣道の礼儀作法といえます。<br> また、『剣道の理念』に、「剣道は剣の理法の修練による人間形成の道である」とあります。人間形成の道とあるように、剣道を通して人として成長することができます。子供の頃から礼法について学んでおくと、社会に出た時の言葉遣いや礼儀などが自然とできるようになっています。">
+                    
+                    <span>タッチして詳細を見る</span>
+                </div>
+                <div class="card-title">礼儀・作法</div>
+            </div>
+
+            <!-- 写真2 -->
+            <div class="photo-card">
+                <div class="interactive-photo" data-bg="images/photo2.jpg" data-modal-bg="images/photo2_large.jpg" data-title="基礎体力の向上" data-text="剣道によって向上する基礎体力は主に「筋持久力（スタミナ）」「体幹」「瞬発力」です。<br> スタミナは重い防具を着けて繰り返し稽古し、動き回ることで身につきます。これによって、疲れにくい体になり、日常的な運動・動作が楽になります。<br>体幹は正しい構えの維持や、相手との体当たり、足捌きによって身につきます。これによって姿勢が良くなったり、怪我防止につながります。<br>瞬発力は相手の隙をみつけた一瞬の打ち込みや踏み込みなどで身につきます。これによって反射神経が向上し、危険回避や日常的な動作に役立ちます。">
+                    <span>タッチして詳細を見る</span>
+                </div>
+                <div class="card-title">基礎体力向上</div>
+            </div>
+
+            <!-- 写真3 -->
+            <div class="photo-card">
+                <div class="interactive-photo" data-bg="images/photo3.jpg" data-modal-bg="images/photo3_large.jpg" data-title="メンタル面（忍耐力・継続力向上）" data-text="剣道において「忍耐力（精神的なタフさ）」と「継続力」は、身体的な力よりも鍛えられる力と言えます。人間形成の道であるため、日々の稽古そのものがこの二つの力を育てる仕組みになっています。<br>忍耐力は暑さや寒さ、きつい稽古を乗り越えることで、自分の感情をコントロールする力が備わります。また、ストレスに強くなり、トラブルが生じても感情的に乱れずに対処することができます。<br>継続力は基本練習の反復や素振り、段位取得や大会への目標設定による日々の稽古により力をつけることができます。継続力があると「すぐに結果が出ないこと」でも諦めずにコツコツ努力することができ、目標達成につながります。">
+                    <span>タッチして詳細を見る</span>
+                </div>
+                <div class="card-title">忍耐力・継続力</div>
+            </div>
+        </div>
+
+
+
+
+        </section>
+
+        <!-- 3. 活動場所のマップ -->
+        <section id="map" class="container bg-gray">
+            <h2>活動場所</h2>
+            <p>さいたま市立春里中学校　武道場にて活動中</p>
+           
+<div class="map-iframe-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3230.2472411832982!2d139.6616024401223!3d35.94092131577942!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018c733a3afd0e5%3A0x2c5fccc8c6e05d70!2z44GV44GE44Gf44G-5biC56uL5pil6YeM5Lit5a2m5qCh!5e0!3m2!1sja!2sjp!4v1788763289416!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+        </section>
+
+        <!-- 4. 今後のスケジュール（ボタン開閉式） -->
+        <section id="schedule" class="container">
+            <h2>今後のスケジュール</h2>
+            <p class="subtitle">カレンダーや稽古日時の詳細はこちら</p>
+            <button id="schedule-toggle-btn" class="main-btn">📅 スケジュールを開く</button>
+
+            <!-- 📅 ここからスケジュールの内側を差し替え -->
+            <div class="schedule-board" id="schedule-content">
+                <div class="schedule-flex-container">
+                    
+                    <!-- 💡 左側の部屋：文字テキスト -->
+                    <div class="schedule-text-side">
+                        <h3>2026年9月の稽古予定</h3>
+                        <p><strong>【稽古日時】</strong><br>毎週 日曜日・月曜日</p>
+                        <p>稽古時間：19:00〜21:00</p>
+                    
+                        <hr>
+                        <p class="notice">⚠️ 13日（日）、21日（月）の稽古はお休みです。</p>
+                        <p>５日（土）はさいたま市民スポーツ大会剣道大会、26日（土）〜28日（日）はさいたま市中学校新人体育大会があります。</p>
+                    </div>
+                    
+                    <!-- 💡 右側の部屋：自作のカレンダー画像 -->
+                     <div class="schedule-image-side">
+                        <img src="images/calendar.JPG" data-modal-bg="images/calendar.JPG" class="calendar-img interactive-photo" alt="今月のスケジュールカレンダー">
+                    </div>
+                    
+                </div>
+            </div>
+            <!-- 📅 ここまでスケジュールの内側を差し替え -->
+        </section>
+
+          <!-- 🙋 ここからQ&Aの差し替え（4つに増やしました） -->
+        <section id="qa" class="container bg-gray">
+            <h2>よくあるご質問 (Q&A)</h2>
+            
+            <!-- 質問1 -->
+            <div class="qa-item">
+                <button class="qa-question-btn">Q. まったくの初心者ですが、ついていけるか心配です。</button>
+                <div class="qa-answer-content">
+                    <p>A.養心館では、成長スピードに合わせてそれぞれに合った指導を行っております。剣道の知識０でも礼法や基本動作から指導していきますので、初心者でも全く問題ありません。<br>もし1人で始めるのが不安でしたら、お友達を誘って一緒に剣道を始めるのもおすすめです！</p>
+                </div>
+            </div>
+            
+            <!-- 質問2 -->
+            <div class="qa-item">
+                <button class="qa-question-btn">Q. 見学・体験をしたいのですがどうすればいいですか？</button>
+                <div class="qa-answer-content">
+                    <p>A. 養心館では見学・体験を随時募集中です。<br>見学・体験希望の方はお手数ですがインスタグラムのDMまでご連絡ください。インスタグラムは本ウェブサイト内にて掲載しております。</p>
+                </div>
+            </div>
+
+            <!-- 質問3 -->
+            <div class="qa-item">
+                <button class="qa-question-btn">Q. 見学・体験時に必要なものは？</button>
+                <div class="qa-answer-content">
+                    <p>A.見学の際、特別な持ち物は必要ございません。なお、水分補給のため、必要に応じてお飲み物をご持参ください。<br>体験をご希望の方は、動きやすい格好でお越しいただき、水分補給用のお飲み物とタオルをご持参ください。また、「中学校から剣道を始め、道場に入って剣道を続けたい」という方は、実際に稽古に参加していただくことも可能です。その際は、ご自身の竹刀や防具一式をお持ちの上ご参加ください。<br>その他詳細につきましては、ご連絡いただいた際にご案内いたします。
+
+
+
+                    </p>
+                </div>
+            </div>
+
+            <!-- 質問4 -->
+            <div class="qa-item">
+                <button class="qa-question-btn">Q. 月謝や入会金はどれくらいかかりますか？</button>
+                <div class="qa-answer-content">
+                    <p>A. 養心館では、気軽に剣道を始めていただけるよう、入会金は頂戴しておりません。<br>毎月の月謝は1,500円となっております。なお、安心・安全に稽古を行うため、月謝とは別にスポーツ保険料を徴収させていただいております。<br>詳細につきましては、見学・体験の際にご案内させていただきます。
+                        
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- 🙋 ここまでQ&Aの差し替え -->
+
+ </section>
+
+        <!-- 📸 【新設】ここからInstagramに飛ばすためのおしゃれなボタンエリア -->
+        <section class="container" style="text-align: center; padding-top: 10px;">
+            <p style="margin-bottom: 20px; font-weight: bold; color: #111b24;">＼ 稽古風景やお知らせなど更新中 ／</p>
+            <a href="https://www.instagram.com/yoshinkan_omiya?stkn=MWhmMzExMWV0d2k5Zw%3D%3D&utm_source=qr" target="_blank" class="insta-large-btn">
+                📸 養心館の公式Instagramを見る
+            </a>
+        </section>
+
+        <!-- ここから【新設】お知らせ・活動報告 -->
+    <section id="news" class="container">
+      <h2>お知らせ・活動報告</h2>
+      <p class="subtitle">記事をタップすると結果や写真をご覧いただけます</p>
+
+      <ul class="blog-list">
+        <!-- 記事1（写真あり） -->
+        <li class="blog-item interactive-photo" 
+            data-modal-bg="images/event1.JPG" 
+            data-title="2026/7/8 七夕パーティ" 
+            data-text="7月8日 七夕パーティ<br>小学生メインのパーティを開催しました🎋<br>中学生にはゲームのお手伝いをしてもらいました！<br>最後にビンゴ大会を行い大盛り上がり🔥">
+          ・2026/7/8 七夕パーティ
+        </li>
+
+        <!-- 記事2（写真あり） -->
+        <li class="blog-item interactive-photo" 
+            data-modal-bg="images/event2.JPG" 
+            data-title="2026/12/1 クリスマス会開催決定" 
+            data-text="12月21日 クリスマス会開催決定！<br>道場会員はもちろんのこと、入会していない小学生も参加可能です⛄️<br>剣道をやったことのない子でも楽しめるようなゲームを用意しています！<br>クリスマスプレゼントも用意しています🎁<br>ぜひお友達や兄弟誘ってご参加ください！<br>会の参加人数把握のため、参加される方はお手数ですがInstagramのDMまでご連絡ください🙇">
+          ・2026/12/1 12月21日 クリスマス会開催決定！
+        </li>
+
+       
+      </ul>
+
+      <!-- 記事が6件以上になると自動で表示されるボタン -->
+      <button id="news-more-btn" class="news-more-btn" style="display: none;">もっと見る</button>
+    </section>
+    <!-- ここまでお知らせ・活動報告 -->
+
+
+        <footer>
+            <p>&copy; 2026 養心館 All Rights Reserved.</p>
+        </footer>
+
+    </div>
+<!-- 🌟 画面中央に出るポップアップ（モーダル）の箱をここに追加 -->
+    <div class="modal-overlay" id="photo-modal">
+        <div class="modal-window">
+            <button class="modal-close-btn" id="modal-close-btn">&times;</button>
+            <div class="modal-img-container" id="modal-img"></div>
+            <div class="modal-body">
+                <h3 id="modal-title">タイトル</h3>
+                <p id="modal-text">ここに説明文が入ります。</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+ 
